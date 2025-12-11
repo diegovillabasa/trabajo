@@ -1,0 +1,36 @@
+body {
+  background-color: #000;
+  color: orange;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+
+form {
+  background-color: #111;
+  border: 2px solid orange;
+  border-radius: 10px;
+  width: 320px;
+  margin: auto;
+  padding: 20px;
+}
+
+input, textarea, select, button {
+  width: 90%;
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  font-size: 14px;
+}
+
+button {
+  background-color: orange;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: darkorange;
+}
